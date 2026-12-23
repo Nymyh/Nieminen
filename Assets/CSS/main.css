@@ -3,3 +3,13 @@ body {
     color: white;
     font-family: monospace;
 }
+
+a {
+    color: blue;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
